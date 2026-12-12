@@ -8,7 +8,7 @@ const isStudent = true;
 // Update a let variable later in the code 
 sessionsDone = sessionsDone + 1;
 
-console.log('Profile Card: ${firstName} from ${homeCity}, age ${currentAge}, sesssions completed: ${sessionsDone}, student: ${isStudent}');
+console.log(`Profile Card: ${firstName} from ${homeCity}, age ${currentAge}, sesssions completed: ${sessionsDone}, student: ${isStudent}`);
 console.log(typeof firstName);
 console.log(typeof sessionsDone);
 console.log(typeof isStudent);
